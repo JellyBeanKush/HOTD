@@ -1,66 +1,66 @@
 {
-  "summary": "November 27, 2026, ushers in a day of expansive energy and bold confidence, driven by the Sun and Mercury in Sagittarius alongside a potent Mars-Jupiter conjunction in Leo. This powerful combination fuels creative expression and adventurous pursuits, while a call for spiritual re-evaluation and structured self-redefinition echoes with Saturn and Neptune retrograding through Aries. Opportunities for significant personal growth blend with a need for practical grounding in relationships and values.",
+  "summary": "November 28, 2026, carries a strong current of Sagittarian optimism and a quest for truth, with the Sun, Mercury, and Moon all active in this expansive sign. However, Mars retrograde in Gemini encourages a careful re-evaluation of communication and actions, urging us to think before we leap. Practical matters, relationships, and deep societal transformations are also prominent themes, calling for both grounded decisions and an open mind.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "With Saturn and Neptune retrograding in your sign, this is a profound period to redefine your identity and spiritual path, integrating practical structures with intuitive insights. The North Node further empowers you to bravely initiate new personal ventures, demanding authenticity and courage in your self-expression."
+      "text": "With Mars, your ruling planet, in retrograde, this is a vital period for internal reflection on your impulses and actions, rather than outward assertion. The South Node in Aries continues to encourage you to release old patterns of self-focus in favor of more balanced connections."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "As the Moon shifts into Gemini and Uranus retrogrades through your second house, expect unconventional ideas to shake up your financial approach and personal values. Venus in Capricorn encourages a practical and disciplined approach to long-term goals, particularly those that offer stability and security."
+      "text": "Uranus retrograde in your sign is prompting an internal reassessment of your personal values and security, bringing unexpected shifts to your foundations. Venus in Capricorn supports a practical and disciplined approach to your finances and relationships, favoring long-term stability."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "With the Moon and Uranus retrograding in your sign, your intellectual curiosity is heightened, urging you to explore new forms of communication and personal freedom. Mercury in your partnership house encourages expansive and philosophical discussions, fostering growth through shared ideas."
+      "text": "Mars retrograde in your sign means your words and actions are under a powerful lens, requiring careful reconsideration before you communicate or initiate. This period encourages you to re-evaluate your motivations and redirect your energy towards more constructive, internally aligned endeavors."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "The powerful Mars-Jupiter conjunction in your second house signifies a boost in your financial confidence and resources, encouraging bold investments in your talents. Venus in Capricorn in your relationship sector calls for serious commitment and a practical approach to your most important bonds."
+      "text": "The Moon’s journey from intense Scorpio into adventurous Sagittarius encourages a shift from deep emotional introspection to a more optimistic outlook. You may find yourself seeking profound truths within your closest bonds, ready to expand your understanding of shared realities."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "With Mars and Jupiter conjunct in your sign, your natural leadership and creative spark are amplified, urging you to take bold action and express yourself with immense confidence. Opportunities for recognition and dramatic self-expression are abundant, but watch for overindulgence or hubris in your passionate pursuits."
+      "text": "Your natural exuberance and desire for creative expression are amplified by Jupiter in your sign, bringing opportunities for significant growth and recognition. Be mindful of potential clashes between your grand visions and unexpected shifts around your resources, calling for adaptability."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "The Moon in your career sector brings a flurry of communications and new ideas to your professional life, encouraging adaptability and mental agility. With Sun and Mercury in your home sector, focus on expanding your personal space or engaging in philosophical discussions with family."
+      "text": "Your meticulous mind is drawn to broader philosophical concepts and adventurous ideas with Mercury in Sagittarius, encouraging a wider perspective. This energy prompts you to look beyond the details, embracing a more optimistic and bigger-picture approach to your daily life."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "The South Node in your sign prompts you to release old patterns of people-pleasing, allowing you to establish a more authentic sense of self within your relationships. Saturn and Neptune in your partnership house call for a grounded yet compassionate re-evaluation of your closest bonds, fostering both structure and spiritual connection."
+      "text": "The North Node in your sign highlights your karmic path towards balanced relationships and diplomacy, urging you to prioritize fairness and harmony. You may find yourself navigating practical challenges in partnerships, learning to integrate your personal needs with shared goals for mutual benefit."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "The Mars-Jupiter conjunction in your tenth house brings dynamic energy to your career, potentially leading to bold advancements and public recognition for your efforts. Pluto retrograding in your home sector signifies deep transformations within your living situation or family dynamics, requiring you to embrace powerful changes."
+      "text": "The early part of the day deepens your emotional intensity with the Moon in your sign, allowing for powerful introspection and regeneration. As the day progresses, the Sagittarian energy encourages you to release some of that intensity and embrace a more expansive, forward-looking perspective on shared resources."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With the Sun and Mercury in your sign, your adventurous spirit and quest for truth are ignited, making it an excellent time for learning, travel, and sharing your philosophical insights. The powerful Mars-Jupiter conjunction in your ninth house further amplifies your desire for expansion, higher education, and exploring foreign horizons."
+      "text": "With a powerful stellium of the Sun, Mercury, and the Moon in your sign, your adventurous spirit and quest for truth are at an all-time high, propelling you forward. This is an excellent time for bold declarations and expanding your horizons, though mindful communication is key to avoid misunderstandings."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Venus in your sign enhances your natural charm and brings a practical, committed energy to your personal relationships and self-worth. Pluto retrograding in your second house continues to facilitate profound transformations in your financial landscape, urging a re-evaluation of your material values."
+      "text": "Your relationships and financial matters are approached with a highly practical and disciplined mindset thanks to Venus in your sign, seeking enduring stability. You are ready to build lasting foundations in your personal life, prioritizing commitment and tangible results in your connections."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Pluto retrograding in your sign signifies a period of deep personal transformation, encouraging you to confront power dynamics and redefine your individual purpose within the collective. The Mars-Jupiter conjunction in your partnership house brings exciting and expansive energy to your one-on-one relationships, fostering growth and shared adventures."
+      "text": "Deep societal and personal transformations are underway with Pluto in your sign, pushing you to redefine your role within communities and collective structures. This potent energy empowers you to advocate for change and challenge existing power dynamics, fostering innovation."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Saturn and Neptune retrograding in your financial house prompt you to bring structure to your spiritual values and re-evaluate your material worth with both discipline and compassion. The Mars-Jupiter conjunction in your sixth house energizes your daily routines and work life, making it an excellent time for bold initiatives in health or service."
+      "text": "Saturn in your sign brings important lessons about boundaries and self-discipline, asking you to ground your spiritual insights into tangible reality. You may find yourself navigating a delicate balance between compassionate service to others and protecting your own sensitive energy and well-being."
     }
   ],
-  "date": "November 27, 2026"
+  "date": "November 28, 2026"
 }
