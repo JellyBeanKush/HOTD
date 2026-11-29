@@ -1,66 +1,66 @@
 {
-  "summary": "November 28, 2026, carries a strong current of Sagittarian optimism and a quest for truth, with the Sun, Mercury, and Moon all active in this expansive sign. However, Mars retrograde in Gemini encourages a careful re-evaluation of communication and actions, urging us to think before we leap. Practical matters, relationships, and deep societal transformations are also prominent themes, calling for both grounded decisions and an open mind.",
+  "summary": "With the Sun traveling through adventurous Sagittarius in powerful resonance with energetic Fire placements, today sparks vibrant inspiration, courage, and creative ambition. High-spirited planetary currents invite bold self-expression and the pursuit of expansive, visionary horizons. Balance this dynamic drive with authentic communication to turn your most daring ideas into lasting momentum.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "With Mars, your ruling planet, in retrograde, this is a vital period for internal reflection on your impulses and actions, rather than outward assertion. The South Node in Aries continues to encourage you to release old patterns of self-focus in favor of more balanced connections."
+      "text": "The potent fiery atmosphere energizes your personal drive and sharpens your appetite for adventure. Channel this vibrant confidence into long-term plans that demand bold initiative and decisive leadership."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Uranus retrograde in your sign is prompting an internal reassessment of your personal values and security, bringing unexpected shifts to your foundations. Venus in Capricorn supports a practical and disciplined approach to your finances and relationships, favoring long-term stability."
+      "text": "Cosmic currents urge you to cultivate emotional security within your domestic life and close foundations. Establishing firm inner peace now will empower you to welcome upcoming growth without unnecessary stress."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Mars retrograde in your sign means your words and actions are under a powerful lens, requiring careful reconsideration before you communicate or initiate. This period encourages you to re-evaluate your motivations and redirect your energy towards more constructive, internally aligned endeavors."
+      "text": "Lively mental stimulation brings fresh clarity to your communications and neighborhood connections. Speak your visionary thoughts aloud, as your ideas will resonate deeply with like-minded collaborators."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "The Moon’s journey from intense Scorpio into adventurous Sagittarius encourages a shift from deep emotional introspection to a more optimistic outlook. You may find yourself seeking profound truths within your closest bonds, ready to expand your understanding of shared realities."
+      "text": "Promising financial and professional prospects reward you for recognizing your true, inherent value. Trust your gut instincts when making tangible commitments, and assert yourself with calm authority."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Your natural exuberance and desire for creative expression are amplified by Jupiter in your sign, bringing opportunities for significant growth and recognition. Be mindful of potential clashes between your grand visions and unexpected shifts around your resources, calling for adaptability."
+      "text": "Dynamic planetary vitality illuminates your sign, amplifying your charisma and natural artistic flair. Step boldly into the spotlight, because your warmth and optimism have an undeniable magnetic pull today."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Your meticulous mind is drawn to broader philosophical concepts and adventurous ideas with Mercury in Sagittarius, encouraging a wider perspective. This energy prompts you to look beyond the details, embracing a more optimistic and bigger-picture approach to your daily life."
+      "text": "A quiet reflective mood invites you to step back from bustling routines to restore your spirit. Solitude will yield profound revelations that help you peacefully close out outdated chapters."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "The North Node in your sign highlights your karmic path towards balanced relationships and diplomacy, urging you to prioritize fairness and harmony. You may find yourself navigating practical challenges in partnerships, learning to integrate your personal needs with shared goals for mutual benefit."
+      "text": "Your social circle buzzes with shared purpose, making this an ideal moment for collaborative dreams. Surround yourself with allies who appreciate your diplomacy and inspire your grandest aspirations."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "The early part of the day deepens your emotional intensity with the Moon in your sign, allowing for powerful introspection and regeneration. As the day progresses, the Sagittarian energy encourages you to release some of that intensity and embrace a more expansive, forward-looking perspective on shared resources."
+      "text": "Professional breakthroughs are highlighted as your fierce focus captures the attention of key decision-makers. Step into greater visibility with pride, knowing your hard work is building a durable legacy."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With a powerful stellium of the Sun, Mercury, and the Moon in your sign, your adventurous spirit and quest for truth are at an all-time high, propelling you forward. This is an excellent time for bold declarations and expanding your horizons, though mindful communication is key to avoid misunderstandings."
+      "text": "With the Sun fueling your sign, an unshakeable sense of freedom and curiosity steers your journey. Venture beyond your usual comfort zone through philosophical study, creative exploration, or spontaneous travel."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Your relationships and financial matters are approached with a highly practical and disciplined mindset thanks to Venus in your sign, seeking enduring stability. You are ready to build lasting foundations in your personal life, prioritizing commitment and tangible results in your connections."
+      "text": "Deep emotional or financial collaborations receive a clarifying and empowering charge under current skies. Approach delicate joint matters with transparent honesty, and you will unlock authentic mutual empowerment."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Deep societal and personal transformations are underway with Pluto in your sign, pushing you to redefine your role within communities and collective structures. This potent energy empowers you to advocate for change and challenge existing power dynamics, fostering innovation."
+      "text": "Key partnerships take center stage, offering a balance between personal freedom and profound devotion. Engaging in lively, candid dialogue will fortify your most meaningful connections for the road ahead."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Saturn in your sign brings important lessons about boundaries and self-discipline, asking you to ground your spiritual insights into tangible reality. You may find yourself navigating a delicate balance between compassionate service to others and protecting your own sensitive energy and well-being."
+      "text": "Invigorating transits inspire you to bring creative flair and energetic order to daily routines. Revitalize your physical wellness habits so your body can fully support your soaring spiritual vision."
     }
   ],
-  "date": "November 28, 2026"
+  "date": "November 29, 2026"
 }
