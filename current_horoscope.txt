@@ -1,66 +1,66 @@
 {
-  "summary": "The cosmic energy for November 30, 2026, is a blend of expansive Sagittarian vision tempered by significant retrograde activity among the outer planets. We're encouraged to seek truth and communicate openly, yet this drive is channeled inward, prompting deep re-evaluation of personal courage, collective ideals, and our approach to relationships. It's a day for introspection and revising foundations rather than launching new initiatives.",
+  "summary": "Celestial alignments on December 2, 2026, invite profound inner reflection paired with a strong push toward practical execution. As cosmic energies bridge visionary ideals and grounded reality, you have a prime opportunity to structure your dreams. Trust your intuition to guide your daily ambitions through this dynamic shift.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your sense of self and personal boundaries are undergoing a deep review, urging you to redefine what true courage means. Spiritually, you might be reassessing long-held ideals, finding clarity by stripping away illusions about your path."
+      "text": "Your natural fiery drive receives a grounding boost today, helping you tackle long-term projects with newfound discipline. Direct your boundless energy toward strategic planning rather than impulsive leaps."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Your sense of adventure and higher learning are highlighted, encouraging practical exploration of new philosophies. You're called to ground your values in tangible ways as you expand your worldview, seeking lasting wisdom."
+      "text": "Financial matters and personal values take center stage, urging you to secure your foundations. Embrace steady, deliberate progress to cultivate lasting comfort and peace of mind."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Your personal philosophy and freedom of thought are undergoing a significant re-evaluation, pushing you to question established beliefs about yourself. Unexpected insights regarding your identity and communication style may arise as you revisit past decisions and intellectual pursuits."
+      "text": "Your ruling planet stimulates lively intellectual pursuits and deepens your curiosity about the world around you. Engage in meaningful conversations that expand your perspective and spark innovative ideas."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Your drive and actions are highly internalized, prompting a deep reassessment of how you assert your needs within your personal sphere. Focus on nurturing your emotional well-being and processing underlying frustrations before taking outward action."
+      "text": "Emotional introspection allows you to release old baggage and clear space for fresh domestic harmony. Nurture your inner sanctuary to build resilience against external chaos."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "With the Moon in your sign, your emotions are heightened and you feel a strong urge to express your authentic self and creative spirit. Seek opportunities for joyful self-expression and allow your generous heart to lead, while being mindful of needing appreciation."
+      "text": "Creative inspiration shines brightly, inviting you to share your unique talents with an appreciative audience. Step into the spotlight with confidence, but remain open to collaborative feedback."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Your friendships and group associations might feel emotionally charged, urging you to find nurturing ways to manage your social engagements. Reflect on how your service to others truly aligns with your inner emotional needs within your community, and make adjustments."
+      "text": "Meticulous organization brings a profound sense of relief as you streamline your daily routines. Focus on wellness habits that nourish both your physical vitality and mental clarity."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "This is a powerful time for expanding your horizons through learning, local connections, or philosophical discussions with siblings and neighbors. Your worldview is broadening, encouraging you to seek out new perspectives and communicate your evolving truths clearly within your immediate environment."
+      "text": "Relationships require a delicate balance of compromise and self-assertion today. Strive for aesthetic harmony in your surroundings to restore your internal equilibrium."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "You're diving deep into your personal finances and sense of self-worth, seeking deeper meaning in your material security. Focus on open and honest communication about your values and resources to build a more stable foundation."
+      "text": "Transformative energies encourage you to dive deep into psychological truths and shed outdated patterns. Trust your sharp intuition to navigate complex emotional landscapes with grace."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With the Sun and Mercury in your sign, your clarity, voice, and personal mission are powerfully illuminated, making it a great day for self-expression. You're driven to explore new ideas and communicate your truths with conviction, igniting your personal path."
+      "text": "Optimism fuels your desire for adventure and higher learning during this expansive transit. Embrace spontaneous opportunities for growth, keeping your eyes on the broader horizon."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Your personal values and self-worth are beautifully highlighted, making it an excellent time to invest in self-care and appreciate your own strengths. You are building solid foundations for your relationships and finances, ensuring security and long-term satisfaction."
+      "text": "Professional ambitions come into sharp focus, rewarding your diligent work ethic with tangible progress. Maintain your disciplined stride as you climb toward your long-term goals."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Deep, transformative changes are unfolding within your sense of identity and personal power, prompting you to revisit your core purpose. This retrograde period encourages a profound internal restructuring of how you exert influence and embody your unique vision."
+      "text": "Innovative networking opens unexpected doors for community involvement and futuristic ventures. Share your eccentric visions with like-minded peers who truly appreciate your uniqueness."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Your home life and emotional foundations are undergoing significant re-evaluation, urging you to revisit your sense of belonging and inner security. Unexpected shifts in family dynamics or living situations might arise, prompting you to redefine what truly feels like 'home'."
+      "text": "Your imaginative and spiritual sensibilities are heightened, making this an ideal time for artistic expression. Honor your boundaries and allow yourself moments of quiet retreat."
     }
   ],
-  "date": "November 30, 2026"
+  "date": "December 2, 2026"
 }
