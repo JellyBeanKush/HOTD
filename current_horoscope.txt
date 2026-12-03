@@ -1,66 +1,66 @@
 {
-  "summary": "Celestial alignments on December 2, 2026, invite profound inner reflection paired with a strong push toward practical execution. As cosmic energies bridge visionary ideals and grounded reality, you have a prime opportunity to structure your dreams. Trust your intuition to guide your daily ambitions through this dynamic shift.",
+  "summary": "The celestial landscape on December 3, 2026, features a vibrant Sagittarius Sun igniting a thirst for philosophical expansion and adventure. Meanwhile, the grounding influence of lunar and planetary aspects urges everyone to balance grand visions with practical execution.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your natural fiery drive receives a grounding boost today, helping you tackle long-term projects with newfound discipline. Direct your boundless energy toward strategic planning rather than impulsive leaps."
+      "text": "Your ruling planet fires up your desire for long-distance travel and higher learning today. Embrace spontaneous opportunities to broaden your horizons and share your infectious enthusiasm with others."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Financial matters and personal values take center stage, urging you to secure your foundations. Embrace steady, deliberate progress to cultivate lasting comfort and peace of mind."
+      "text": "Deep financial and emotional transformations are highlighted under this cosmic weather. Focus on restructuring shared resources to secure long-term stability and peace of mind."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Your ruling planet stimulates lively intellectual pursuits and deepens your curiosity about the world around you. Engage in meaningful conversations that expand your perspective and spark innovative ideas."
+      "text": "Partnerships take center stage as the Sagittarius Sun illuminates your relationship sector. Honest, heart-to-heart conversations will clear up any lingering misunderstandings and strengthen your bonds."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Emotional introspection allows you to release old baggage and clear space for fresh domestic harmony. Nurture your inner sanctuary to build resilience against external chaos."
+      "text": "Your daily routine and wellness habits demand your mindful attention today. Implementing small, positive lifestyle adjustments will yield remarkable improvements in your overall vitality."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Creative inspiration shines brightly, inviting you to share your unique talents with an appreciative audience. Step into the spotlight with confidence, but remain open to collaborative feedback."
+      "text": "Creativity and romance are intensely stimulated by the current planetary alignments. Let your playful spirit shine brightly and don't hesitate to express your passions boldly."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Meticulous organization brings a profound sense of relief as you streamline your daily routines. Focus on wellness habits that nourish both your physical vitality and mental clarity."
+      "text": "Domestic life and family matters require your grounded, nurturing approach. Creating a harmonious sanctuary at home will provide the perfect recharge for your busy mind."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Relationships require a delicate balance of compromise and self-assertion today. Strive for aesthetic harmony in your surroundings to restore your internal equilibrium."
+      "text": "Your immediate environment is buzzing with stimulating ideas and social interactions. Use your natural diplomacy to network effectively and champion collaborative local projects."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Transformative energies encourage you to dive deep into psychological truths and shed outdated patterns. Trust your sharp intuition to navigate complex emotional landscapes with grace."
+      "text": "Financial clarity is within reach if you carefully evaluate your current asset management strategies. Trust your sharp intuition when making important purchasing or investment decisions."
     },
     {
       "name": "Sagittarius",
-      "emoji": "♐",
-      "text": "Optimism fuels your desire for adventure and higher learning during this expansive transit. Embrace spontaneous opportunities for growth, keeping your eyes on the broader horizon."
+      "emoji": "Sagittarius",
+      "text": "With the Sun blazing in your sign, your personal power and charisma are at an all-time high. Step into the spotlight and pursue your most ambitious personal goals with unwavering confidence."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Professional ambitions come into sharp focus, rewarding your diligent work ethic with tangible progress. Maintain your disciplined stride as you climb toward your long-term goals."
+      "text": "A quiet, reflective energy encourages you to review your behind-the-scenes progress. Prioritize rest and spiritual centering to prepare for your upcoming solar return."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Innovative networking opens unexpected doors for community involvement and futuristic ventures. Share your eccentric visions with like-minded peers who truly appreciate your uniqueness."
+      "text": "Your involvement in group activities and community networking brings deeply rewarding connections. Share your visionary ideals with like-minded peers to spark collective innovation."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Your imaginative and spiritual sensibilities are heightened, making this an ideal time for artistic expression. Honor your boundaries and allow yourself moments of quiet retreat."
+      "text": "Career ambitions and professional recognition are strongly favored by the current transits. Step up to leadership roles and showcase your unique talents to authority figures."
     }
   ],
-  "date": "December 2, 2026"
+  "date": "December 3, 2026"
 }
