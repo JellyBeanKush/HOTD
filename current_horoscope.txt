@@ -1,66 +1,66 @@
 {
-  "summary": "The expansive Sagittarius Sun harmonizes with dynamic fire energy today, igniting bold optimism, creative ambition, and adventurous pursuits across the collective. Meanwhile, the Moon's diplomatic transit through Libra encourages balanced collaboration, reminding us to pair bold initiative with graceful communication.",
+  "summary": "With the vibrant Sagittarius Sun stimulating our collective vision and the waning Moon encouraging introspective clearing, December 5, 2026, blends forward-looking optimism with deep emotional release. Bold cosmic aspects invite honest philosophical inquiry and decisive action toward authentic personal expansion.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "With energizing fire influences fueling your spirit, creative inspiration and leadership come naturally today. Channel your vibrant passion into endeavors that benefit from both bold courage and long-term vision."
+      "text": "The Sagittarius Sun sparks your adventurous spirit and inspires bold intellectual pursuits. Channel this expansive fire into long-term plans while keeping your natural impulsiveness grounded."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Planetary transits invite you to focus on the balance between intimate partnerships and shared resources. Trust your steady instincts to navigate complex discussions with composure and lasting integrity."
+      "text": "Deep introspective currents invite you to examine shared investments and personal boundaries. Release lingering emotional attachments to create genuine room for stability and mutual trust."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "The Sun in your relationship sector highlights collaborative projects and brings invigorating clarity to one-on-one connections. Stay open to unexpected insights, as fresh perspectives can dramatically expand your horizons."
+      "text": "Partnerships step into the spotlight today as cosmic energies illuminate your relational sphere. Engage in transparent, meaningful dialogue to revitalize and harmonize your closest bonds."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Daily routines and wellness practices receive a welcome boost of vitality and organized momentum today. Prioritize balance in your workload so you can nurture both your physical stamina and emotional calm."
+      "text": "Ground your intuitive energy by establishing revitalizing daily habits and mindful work routines. Simple, practical adjustments made now will yield lasting wellness and mental peace."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Vibrant cosmic energy illuminates your creative sector, amplifying your magnetic charisma and appetite for joyful self-expression. Step boldly into the spotlight, making sure to share your generous enthusiasm with those around you."
+      "text": "Radiant celestial alignments awaken your creative spark and inspire playful romantic expression. Share your authentic talents with the world, but remember to leave space for others to shine alongside you."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Your home and foundational roots call for nurturing attention, making this an ideal time to reorganize your sanctuary. Grounding yourself in peaceful surroundings will provide the mental clarity you need for broader ambitions."
+      "text": "Your focus naturally centers on domestic matters and nurturing your emotional foundations. Taking intentional time to declutter your living space will restore your mental focus."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "The Moon moving through your sign sharpens your communication skills and enhances your natural gift for harmonious diplomacy. Speak your truth with confidence, as peers are eager to support your well-balanced ideas."
+      "text": "Stimulating conversations provide fresh perspective on complex projects and creative ideas. Express your truth with diplomatic clarity to foster inspiring connections within your community."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Practical matters surrounding income and personal values take priority, encouraging resourceful financial planning. Blend strategic foresight with your keen intuition to secure promising long-term growth."
+      "text": "Financial priorities and core values receive sharp, intuitive clarity under today's transits. Trust your inner radar to distinguish between fleeting desires and genuine long-term assets."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With the Sun vitalizing your sign, your innate optimism, curiosity, and vitality are operating at peak levels. Set ambitious intentions for personal growth, as your authentic confidence easily inspires everyone around you."
+      "text": "With the Sun shining brightly in your sign, your vitality and visionary leadership are at an annual high. Step boldly into the arena and champion projects that align with your highest aspirations."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Reflective cosmic energy encourages you to recharge in quiet solitude and take stock of your inner landscape. Granting yourself space to rest behind the scenes will yield profound strategic insights for the road ahead."
+      "text": "Subconscious insights surface, gently reminding you that purposeful rest is a key component of success. Allow yourself quiet contemplation behind the scenes before initiating your next strategic move."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Transformative social connections and group endeavors thrive under today's progressive planetary atmosphere. Collaborate with forward-thinking friends or community allies who resonate with your vision for the future."
+      "text": "Collaborative endeavors flourish as your visionary mindset resonates with your social network. Connect with like-minded innovators to build actionable steps toward progressive, community-driven goals."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Your professional trajectory receives productive momentum, highlighting your unique talents in leadership and creative strategy. Pair your empathic nature with clear, decisive action to make a lasting impression in your career."
+      "text": "Professional milestones and public endeavors benefit from your instinctive wisdom and creative empathy. Confidently step into leadership responsibilities, knowing your compassionate vision commands respect."
     }
   ],
-  "date": "December 4, 2026"
+  "date": "December 5, 2026"
 }
