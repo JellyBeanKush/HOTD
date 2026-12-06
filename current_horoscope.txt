@@ -1,66 +1,66 @@
 {
-  "summary": "With the vibrant Sagittarius Sun stimulating our collective vision and the waning Moon encouraging introspective clearing, December 5, 2026, blends forward-looking optimism with deep emotional release. Bold cosmic aspects invite honest philosophical inquiry and decisive action toward authentic personal expansion.",
+  "summary": "The Sun in adventurous Sagittarius harmonizes with intense emotional currents, encouraging bold vision paired with authentic self-discovery. Fiery planetary influences spark passion and creative ambition, urging you to balance expansive dreams with deliberate, grounded action.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "The Sagittarius Sun sparks your adventurous spirit and inspires bold intellectual pursuits. Channel this expansive fire into long-term plans while keeping your natural impulsiveness grounded."
+      "text": "Dynamic fire energy activates your sector of exploration, inspiring you to take a bold leap into unfamiliar terrain. Trust your instincts while practicing deliberate patience, ensuring that your spontaneous ideas translate into lasting achievements."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Deep introspective currents invite you to examine shared investments and personal boundaries. Release lingering emotional attachments to create genuine room for stability and mutual trust."
+      "text": "Intimate connections and shared commitments come into sharp focus, prompting you to address underlying dynamics with honesty. Embracing vulnerability will help clear lingering misunderstandings and anchor your emotional security on firmer ground."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Partnerships step into the spotlight today as cosmic energies illuminate your relational sphere. Engage in transparent, meaningful dialogue to revitalize and harmonize your closest bonds."
+      "text": "Partnerships and meaningful one-on-one interactions take center stage, asking for clear communication and genuine reciprocity. Listen with an open heart to gain valuable perspective and strengthen a pivotal bond in your life."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Ground your intuitive energy by establishing revitalizing daily habits and mindful work routines. Simple, practical adjustments made now will yield lasting wellness and mental peace."
+      "text": "Your daily habits and work routines require a thoughtful recalibration to support your long-term vitality. Step back from overwhelming demands and prioritize restorative practices that bring order to your immediate environment."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Radiant celestial alignments awaken your creative spark and inspire playful romantic expression. Share your authentic talents with the world, but remember to leave space for others to shine alongside you."
+      "text": "A surge of expressive inspiration lights up your artistic and romantic life, encouraging you to share your genuine gifts. Bask in your natural magnetism, but remain generous enough to let others share the spotlight with you."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Your focus naturally centers on domestic matters and nurturing your emotional foundations. Taking intentional time to declutter your living space will restore your mental focus."
+      "text": "Matters of home and family draw your attention inward, highlighting the importance of personal sanctuary and emotional roots. Take time to nurture your private sphere before taking on external pressures or making sweeping changes."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Stimulating conversations provide fresh perspective on complex projects and creative ideas. Express your truth with diplomatic clarity to foster inspiring connections within your community."
+      "text": "Lively conversations and quick-witted exchanges create abundant opportunities for networking and learning today. Channel your curious energy into focused discussions so your most brilliant ideas can gain real traction."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Financial priorities and core values receive sharp, intuitive clarity under today's transits. Trust your inner radar to distinguish between fleeting desires and genuine long-term assets."
+      "text": "Financial choices and core personal values demand practical discernment under today's probing planetary influences. Reevaluate where you invest your precious resources, releasing commitments that no longer align with your authentic worth."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With the Sun shining brightly in your sign, your vitality and visionary leadership are at an annual high. Step boldly into the arena and champion projects that align with your highest aspirations."
+      "text": "The Sun in your sign amplifies your natural charisma, placing your personal desires front and center. Step boldly toward your highest aspirations, but stay attuned to the quieter needs of those walking alongside you."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Subconscious insights surface, gently reminding you that purposeful rest is a key component of success. Allow yourself quiet contemplation behind the scenes before initiating your next strategic move."
+      "text": "Reflective cosmic energy encourages you to retreat slightly and process recent milestones in peaceful contemplation. Give yourself permission to rest deeply, knowing that quiet preparation is the cornerstone of your next major ascent."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Collaborative endeavors flourish as your visionary mindset resonates with your social network. Connect with like-minded innovators to build actionable steps toward progressive, community-driven goals."
+      "text": "Collaborative endeavors and community ideals receive an invigorating boost, reminding you of the power of unity. Connect with forward-thinking allies who resonate with your vision to turn progressive concepts into tangible reality."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Professional milestones and public endeavors benefit from your instinctive wisdom and creative empathy. Confidently step into leadership responsibilities, knowing your compassionate vision commands respect."
+      "text": "Professional aspirations and long-term goals step into a cosmic spotlight, highlighting your unique talents and leadership capability. Align your ambitions with your intuitive ethics to make a meaningful, lasting impact in your field."
     }
   ],
-  "date": "December 5, 2026"
+  "date": "December 6, 2026"
 }
