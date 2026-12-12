@@ -1,66 +1,66 @@
 {
-  "summary": "The celestial landscape on December 10, 2026, features dynamic interactions between Sagittarius solar energy and emotional lunar currents, urging a balance between bold exploration and inner reflection. Collective awareness is heightened, encouraging us to wrap up lingering projects and prepare for upcoming seasonal shifts with intentional clarity.",
+  "summary": "The Sun in expansive Sagittarius harmonizes with an innovative Aquarius Moon, urging visionaries to break traditional boundaries. Energetic sparks fly as forward-thinking concepts align with determined personal ambition, making this an inspiring day for collaborative growth and authentic expression.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your ruling planet pushes you to embrace bold new horizons and adventurous ideas. Channel this fiery motivation into constructive long-term plans rather than impulsive reactions."
+      "text": "Fresh initiative fuels your long-term aspirations today as vibrant celestial currents support bold moves. Trust your natural leadership, but remain receptive to eccentric ideas introduced by supportive allies."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Financial and material security take center stage as you evaluate your current investments. Ground yourself in nature to find peace amidst shifting interpersonal dynamics."
+      "text": "Professional matters find unexpected momentum when you dare to think outside conventional frameworks. Modernizing your career strategy now yields promising results without sacrificing your underlying stability."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Mental agility is your superpower today, making it an ideal time for networking and important conversations. Remember to slow down and truly listen to what others are saying beneath the surface."
+      "text": "A powerful thirst for philosophical discovery pushes you to explore uncharted intellectual territory today. Engage in dynamic discussions or pursue an unconventional subject that broadens your global worldview."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Your intuition is exceptionally sharp, guiding you toward necessary emotional healing at home. Nurture your personal sanctuary to recharge your batteries for the week ahead."
+      "text": "Profound emotional clarity highlights the need to release outdated psychological patterns and attachments. Embracing honest vulnerability with a trusted partner will catalyze a powerful mutual breakthrough."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Creative inspiration flows abundantly, inviting you to share your unique talents with an appreciative audience. Romance and playful self-expression bring unexpected joy into your daily routine."
+      "text": "Partnership dynamics sparkle with spontaneous energy and mutual inspiration today. Be willing to share the spotlight with someone whose innovative perspective complements your natural creative fire."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Organizational prowess helps you untangle complex professional tasks with remarkable ease. Prioritize self-care to prevent burnout from your own high standards."
+      "text": "Revamping your daily workflow becomes effortless when you integrate modern tools and flexible routines. Balance your meticulous focus with intentional pauses to preserve your nervous system and mental energy."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Harmony in relationships is your primary focus, encouraging diplomatic resolutions to lingering conflicts. Embrace artistic pursuits to bring balance and aesthetic pleasure to your environment."
+      "text": "Creative vitality flows smoothly today, sparking playful romance and spontaneous artistic discoveries. Follow your joy wherever it leads without overthinking social expectations or rigid outcomes."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Deep transformative insights surface, allowing you to release old emotional baggage once and for all. Trust your gut instincts when navigating delicate financial or personal partnerships."
+      "text": "Domestic matters benefit from fresh perspectives and an honest evaluation of your personal foundations. Fostering emotional freedom within your living space brings a profound sense of inner security."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With the Sun in your sign, your personal magnetism and optimism are operating at an all-time high. Seize this radiant energy to launch exciting personal endeavors and expand your worldview."
+      "text": "Your communication skills shine brightly, captivating others with visionary optimism and sharp intellect. Channel this communicative surge into writing, networking, or pitching daring new concepts."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Behind-the-scenes preparation yields significant rewards as you strategize your upcoming professional milestones. Allow yourself quiet moments of introspection to align your actions with your core values."
+      "text": "Financial and material matters gain clarity when viewed through an innovative, forward-looking lens. Recognize the tangible worth of your unique skills and consider fresh avenues for sustained growth."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Collaborative group projects and community involvement bring stimulating intellectual engagement your way. Your innovative ideas receive a warm welcome from peers who share your vision."
+      "text": "The lunar energy in your sign places your personal aspirations and authentic identity at center stage. Lead boldly with your original ideals, inspiring those around you to question the status quo."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Career ambitions blend seamlessly with your innate imaginative spirit, opening doors to inspired recognition. Protect your sensitive energy boundaries while navigating bustling public spaces."
+      "text": "Subconscious insights surface vividly, making this an ideal time for therapeutic retreat and meditation. Honor the intuitive wisdom emerging in your dreams as you quietly prepare for your next chapter."
     }
   ],
-  "date": "December 10, 2026"
+  "date": "December 12, 2026"
 }
