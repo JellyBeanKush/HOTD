@@ -1,66 +1,66 @@
 {
-  "summary": "December 17, 2026, brings a profound shift in cosmic energy as planetary alignments encourage deep introspection alongside bold forward-thinking. The prevailing aspect bridges visionary ideals with practical execution, offering a rare window to restructure long-term goals. Collective awareness heightens, urging everyone to balance personal ambition with community responsibility.",
+  "summary": "The late-degree Sagittarius Sun fuels an expansive, visionary mindset just days ahead of the upcoming solstice shift. With the Moon grounding emotions in steadfast Taurus, the day harmoniously bridges ambitious, forward-looking aspirations with practical, physical stability.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your ruling planet fires up your drive for professional advancement today, pushing you to pitch bold ideas to higher-ups. Channel this intense competitive edge into constructive team projects rather than hasty solo pursuits."
+      "text": "Planetary shifts in your sign urge you to balance bold personal growth with emotional patience. Ground these high-energy ambitions today by focusing on practical routines and financial stability."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "A desire for philosophical expansion pulls you far outside your usual comfort zone, making it an ideal time to book travel or dive into advanced studies. Financial patience pays off as long-term investments begin to show steady, reassuring growth."
+      "text": "The Moon in your sign enhances your intuition and brings personal desires into vibrant clarity. Take time to honor your physical senses and establish calm, nourishing boundaries."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Intimate partnerships and shared financial matters take center stage, demanding absolute transparency and clear communication. Trust your intuition when navigating complex emotional negotiations beneath the surface."
+      "text": "Electrifying cosmic currents are sparking brilliant flashes of inspiration deep in your subconscious mind. Retreat into quiet spaces today so you can process these sudden revelations with care."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Relationship dynamics require a delicate balance of emotional vulnerability and firm personal boundaries today. Collaborative ventures thrive if you allow partners to take the lead while you provide steady strategic support."
+      "text": "Friendships and collaborative alliances offer an anchoring presence that makes your future goals feel tangible. Lean on your community for practical advice while remaining true to your emotional compass."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Your daily routine and wellness habits demand a serious overhaul to support your soaring creative ambitions. Streamline your schedule to eliminate draining obligations and free up time for pure self-expression."
+      "text": "Generous cosmic currents highlight your natural magnetism, boosting both your leadership and your professional visibility. Focus on long-term accomplishments that combine your creative spark with steady, methodical execution."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Romance, play, and artistic inspiration take center stage under this vibrant and expressive transit. Do not overthink your creative output; simply let your inner child take the steering wheel."
+      "text": "Supportive earth energy encourages you to expand your worldview through meaningful study or mindful travel planning. Trust that your detailed methodology will support your broader, more adventurous dreams."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Domestic matters and family foundations require your thoughtful attention to restore lasting peace at home. Reorganizing your living space can work wonders for clearing stagnant mental energy and boosting your daily mood."
+      "text": "Intimate bonds and shared financial agreements benefit from a stabilizing, clear-headed approach today. Speak openly about boundaries and mutual investments to reinforce trust with those closest to you."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Your words carry unusual weight and persuasive power today, making it an exceptional time for writing, teaching, or important negotiations. Stay open to unexpected insights brought by neighbors or siblings."
+      "text": "Partnership dynamics provide a solid mirror for your own personal growth and emotional transformation. Practice active listening, allowing mutual loyalty to deepen naturally through everyday gestures."
     },
     {
       "name": "Sagittarius",
-      "emoji": "Sagittarius",
-      "text": "Financial focus sharpens as you find creative ways to maximize your earning potential and secure your material assets. Align your spending habits with your deepest core values to experience true abundance."
+      "emoji": "♐",
+      "text": "As the Sun prepares to leave your sign, reflect on the bold insights gained over the past year. Streamline your health routines and daily workflow so your vitality remains resilient moving forward."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "With the sun shining brightly in your sign, your personal magnetism and vitality reach a stunning yearly peak. Step into leadership roles with absolute confidence because the universe is backing your vision."
+      "text": "Harmonious earth placements unlock a refreshing well of creative joy and romantic warmth. Give yourself full permission to indulge in leisure and artistic expression without demanding immediate productivity."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "A deep need for retreat and spiritual rejuvenation calls you away from the bustling social scene. Honor your inner quietude to process recent changes and recharge your emotional batteries."
+      "text": "Deep transformational shifts make your home environment an essential sanctuary for physical and emotional renewal. Cultivate comforting domestic rituals that ground your spirit amid rapid personal evolution."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Your social network buzzes with exciting opportunities for collaborative networking and visionary group projects. Share your utopian dreams with trusted allies who possess the practical skills to help build them."
+      "text": "Clear, grounded communication allows your imaginative ideas to connect meaningfully with the people around you. Write down your insights or share a heartfelt conversation that strengthens a local connection."
     }
   ],
-  "date": "December 17, 2026"
+  "date": "December 19, 2026"
 }
