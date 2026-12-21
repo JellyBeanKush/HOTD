@@ -1,66 +1,66 @@
 {
-  "summary": "As the winter solstice approaches, the cosmic climate shifts with profound intention and grounded ambition. Planetary alignments urge us to balance visionary goals with practical execution as we close out the year.",
+  "summary": "As the December Solstice ushers in the Sun's entry into Capricorn, a profound collective shift toward structure, accountability, and long-term vision takes root. This grounding energy encourages us to honor our achievements and diligently lay the foundational stones for the future.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your ruling planet fires up your ambition, encouraging you to take bold strides toward your year-end objectives. Channel this dynamic surge into professional planning rather than impulsive debates."
+      "text": "Your ambition is intensely ignited as the Solstice highlights your professional sector and public standing. Channel this potent drive into strategic career planning rather than impulsive leaps."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Earth transits ground your energy, making this an ideal moment to audit your finances and physical spaces. Savor the simple comforts of home as you build a secure foundation for the future."
+      "text": "A deep-seated craving for expansion and philosophical growth colors your worldview today. Embrace new learning horizons or plan a future journey that feeds your enduring spirit."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Mental agility reaches a peak as cosmic currents stimulate your curiosity and social networks. Expect enlightening conversations that could reshape your long-term collaborative projects."
+      "text": "Intimate partnerships and shared resources demand your focused attention and mature negotiation. Delve beneath surface distractions to establish deeper trust and financial clarity."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Deep emotional introspection helps you release old patterns that no longer serve your highest growth. Nurture your inner sanctuary and lean on trusted confidants for heartfelt support."
+      "text": "Your relationships take center stage as the Solstice illuminates your partnership sector. Commit to honest, grounded dialogue that strengthens your closest interpersonal bonds."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Creative expression takes center stage, inviting you to share your unique talents with an appreciative audience. Romance and playful endeavors bring a much-needed spark of joy to your days."
+      "text": "Efficiency and daily wellness routines call for your disciplined dedication today. Streamline your work habits to create sustainable vitality heading into the new season."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Organizational wizardry is your superpower right now, helping you streamline daily routines with ease. Prioritize wellness and self-care to maintain your vitality through the seasonal transition."
+      "text": "Creative expression and romantic endeavors receive a serious, purposeful boost of cosmic energy. Allow yourself to take your passions seriously and craft something of lasting beauty."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Relationships and artistic pursuits are beautifully highlighted under the current skies. Strive for harmony in your partnerships by openly expressing your appreciation and aesthetic visions."
+      "text": "Domestic foundations and family matters require your stabilizing, diplomatic presence. Use this time to create a more secure and harmonious home environment."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Transformative energy empowers you to conquer lingering psychological blocks with quiet determination. Trust your razor-sharp intuition when navigating complex financial or personal investments."
+      "text": "Your communication style becomes notably sharper, more focused, and deeply persuasive. Direct this mental clarity toward writing, networking, or mastering a complex new skill."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "With the sun energizing your sign, your natural optimism and thirst for adventure are contagious. Expand your horizons through learning, travel, or philosophical discussions with kindred spirits."
+      "text": "Financial stewardship and personal values come into sharp, practical focus today. Assess your material assets and set realistic budgetary goals for the upcoming year."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "As your birthday season begins, your focus shifts naturally toward legacy, discipline, and personal empowerment. Set concrete, long-range intentions that harness your legendary structural abilities."
+      "text": "Happy Solstice! With the Sun entering your sign, your personal power and vitality reach an annual peak, empowering you to step boldly into leadership."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Community connections and humanitarian ideals inspire you to collaborate on progressive group initiatives. Quiet moments of reflection will also yield brilliant, unconventional breakthroughs."
+      "text": "A retreat into solitude and spiritual reflection offers much-needed renewal today. Honor your inner world, rest deeply, and process the profound lessons of the past year."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Career aspirations blend seamlessly with your innate spiritual intuition today. Pay close attention to synchronicity and dreams, as they offer profound guidance for your professional path."
+      "text": "Your social sphere and community involvement call for purposeful, collaborative action. Align yourself with like-minded groups that are dedicated to building a better future."
     }
   ],
-  "date": "December 20, 2026"
+  "date": "December 21, 2026"
 }
