@@ -1,66 +1,66 @@
 {
-  "summary": "As the December Solstice ushers in the Sun's entry into Capricorn, a profound collective shift toward structure, accountability, and long-term vision takes root. This grounding energy encourages us to honor our achievements and diligently lay the foundational stones for the future.",
+  "summary": "The winter solstice energy takes root today as the Sun settles firmly into grounded, ambitious Capricorn, highlighting long-term legacy and structural responsibility. With potent outer planet configurations anchoring visionary ideals into practical reality, today calls for balancing disciplined pragmatism with strategic foresight.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your ambition is intensely ignited as the Solstice highlights your professional sector and public standing. Channel this potent drive into strategic career planning rather than impulsive leaps."
+      "text": "Career ambitions take center stage today as the Capricorn Sun sharpens your drive for professional achievement. Channel this disciplined focus into tangible steps rather than rushing toward impulsive milestones."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "A deep-seated craving for expansion and philosophical growth colors your worldview today. Embrace new learning horizons or plan a future journey that feeds your enduring spirit."
+      "text": "A surge of philosophical clarity invites you to broaden your horizons through structured study, travel, or expanding your worldview. Ground your grand visions into realistic plans that honor your innate need for lasting stability."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Intimate partnerships and shared resources demand your focused attention and mature negotiation. Delve beneath surface distractions to establish deeper trust and financial clarity."
+      "text": "Financial matters and deep emotional commitments require your honest, structured attention today. Clear communication will dissolve underlying tensions and establish healthier boundaries in your closest partnerships."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Your relationships take center stage as the Solstice illuminates your partnership sector. Commit to honest, grounded dialogue that strengthens your closest interpersonal bonds."
+      "text": "Relationships take the spotlight as the Sun illuminates your partnership sector, demanding mutual respect and long-term commitment. Balance your nurturing instincts with the necessary boundaries to maintain your own emotional equilibrium."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Efficiency and daily wellness routines call for your disciplined dedication today. Streamline your work habits to create sustainable vitality heading into the new season."
+      "text": "Daily routines, wellness, and practical productivity take priority as the grounded seasonal energy calls for organized habits. Streamlining your workflow now will liberate creative energy for your grander passions later."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Creative expression and romantic endeavors receive a serious, purposeful boost of cosmic energy. Allow yourself to take your passions seriously and craft something of lasting beauty."
+      "text": "Creative self-expression and romantic pursuits are beautifully supported by harmonious Earth energy today. Dedicate time to a structured artistic project or celebrate meaningful, grounded connection with a loved one."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Domestic foundations and family matters require your stabilizing, diplomatic presence. Use this time to create a more secure and harmonious home environment."
+      "text": "Home life, foundational security, and family matters demand your focus and emotional maturity right now. Take quiet time to recharge within your personal sanctuary and resolve domestic responsibilities with grace."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Your communication style becomes notably sharper, more focused, and deeply persuasive. Direct this mental clarity toward writing, networking, or mastering a complex new skill."
+      "text": "Thoughtful conversations and strategic planning yield exceptionally powerful insights under today's focused skies. Pay close attention to details in communications, negotiations, and important neighborhood connections."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "Financial stewardship and personal values come into sharp, practical focus today. Assess your material assets and set realistic budgetary goals for the upcoming year."
+      "text": "Financial stability and resource management come under the microscope as you evaluate your material goals. Building steady, enduring security feels far more rewarding today than pursuing fleeting or speculative risks."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "Happy Solstice! With the Sun entering your sign, your personal power and vitality reach an annual peak, empowering you to step boldly into leadership."
+      "text": "The Sun illuminates your sign, inaugurating your personal new cycle with potent vitality and clear purpose. Step into your authority with quiet confidence and lay down the foundational bricks for the year ahead."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "A retreat into solitude and spiritual reflection offers much-needed renewal today. Honor your inner world, rest deeply, and process the profound lessons of the past year."
+      "text": "Subconscious revelations surface today, nudging you toward rest, introspection, and spiritual closure. Grant yourself permission to step back from the collective noise and recharge your inner batteries in peace."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Your social sphere and community involvement call for purposeful, collaborative action. Align yourself with like-minded groups that are dedicated to building a better future."
+      "text": "Collaborative efforts and shared aspirations gain structured momentum, helping you align with supportive networks and allies. Blend your intuitive empathy with practical group goals to manifest lasting community impact."
     }
   ],
-  "date": "December 21, 2026"
+  "date": "December 22, 2026"
 }
