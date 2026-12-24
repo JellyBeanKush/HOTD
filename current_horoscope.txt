@@ -1,66 +1,66 @@
 {
-  "summary": "The Sun in ambitious Capricorn grounds the collective spirit, demanding practical focus and strategic long-term planning. Meanwhile, an active intellectual Moon fosters dynamic dialogue and curiosity, urging us to harmonize grounded realism with agile mental adaptability. Balancing steadfast responsibility with open-minded communication paves the clearest path forward today.",
+  "summary": "A luminous Cancer Moon illuminates this festive holiday eve, casting a nostalgic, emotional glow in direct opposition to the grounded Capricorn Sun. This cosmic polarity encourages deep appreciation for cherished traditions while fostering vulnerable, nurturing connections with loved ones. It is an ideal evening to anchor yourself in warm domestic comforts and heartfelt reflection.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Professional ambitions take center stage today under the pragmatic light of the Capricorn Sun. Channel your trademark drive into deliberate strategies rather than impulsive moves to command genuine respect."
+      "text": "The tender Cancer Moon encourages you to soften your fiery drive and prioritize domestic comfort tonight. Embrace the warmth of home and allow vulnerable connections with family to renew your spirit."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "A thirst for broader perspective encourages you to step beyond your familiar intellectual borders. Engage with philosophical pursuits or plan future travels that enrich your practical life with deeper meaning."
+      "text": "Heartfelt conversations take center stage as supportive lunar rays foster meaningful emotional dialogue. Your calm, grounded presence brings profound comfort to siblings, neighbors, and close companions."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "The cosmic currents invite you to investigate financial entanglements and deepen intimate bonds. Approach sensitive negotiations with transparency, allowing emotional clarity to transform complex situations into stable solutions."
+      "text": "Material concerns naturally fade into the background as you focus on cultivating genuine emotional security. Cherish simple holiday pleasures and savor the intangible riches found in loving company."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Significant partnerships demand your thoughtful attention as relational matters come into sharp focus. Strive for balanced reciprocity by voicing your own boundaries while honoring the practical needs of others."
+      "text": "With the Moon radiant in your sign, your intuitive and nurturing nature shines with magnetic grace. Honor your emotional needs tonight while generously sharing your festive spirit with those around you."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Daily routines and health rituals require dedicated organization and steady execution today. Streamlining your administrative workload now clears valuable space for the creative endeavors you cherish most."
+      "text": "A quiet, reflective undercurrent invites you to step away from the center of attention and rest. Prioritize peaceful, intimate moments that restore your soul and heal any lingering exhaustion from the year."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Pragmatic creativity flourishes as disciplined energy anchors your artistic and romantic instincts. Take time to craft something enduring, letting your natural eye for detail guide your joyful self-expression."
+      "text": "Warm gatherings with kindred spirits and chosen family bring a profound sense of belonging tonight. Let down your analytical guard and embrace the collective joy and goodwill flowing freely around you."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Domestic priorities and family foundations require a calm, diplomatic touch beneath current transits. Cultivate a secure sanctuary at home so your public pursuits rest upon solid, peaceful ground."
+      "text": "Balancing personal ambitions with cherished holiday traditions brings a deep sense of emotional fulfillment. Focus on creating a welcoming, beautiful environment where everyone feels appreciated and at ease."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Mental agility allows you to dissect complex information and communicate with persuasive precision today. Channel this sharp focus into vital correspondence, contract reviews, or insightful local networking."
+      "text": "A longing for spiritual depth and meaningful adventure enriches your perspective on this sacred evening. Engage in soulful conversations and share uplifting stories that bridge cultural or generational divides."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "Financial realities urge you to balance your natural optimism with smart resource management. Review your budget methodically to build a stable foundation that comfortably supports your grandest ambitions."
+      "text": "Intimate connections and shared memories take on a profound, transformative resonance under tonight's sky. Allow yourself to bond deeply with trusted companions, letting authenticity guide every interaction."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "The Sun in your sign illuminates your personal vitality and sharpens your authoritative presence. Lead by quiet example today, knowing your steady determination inspires confidence in everyone around you."
+      "text": "With the Sun illuminating your sign, the opposing Cancer Moon places special emphasis on significant partnerships. Set aside your structured plans to let genuine tenderness and mutual devotion lead the way."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "A call toward introspection encourages you to process recent developments away from the spotlight. Embrace restorative solitude to recharge your spiritual reserves and let intuitive insights surface naturally."
+      "text": "Thoughtful acts of service and caring for the comfort of others provide quiet satisfaction this evening. Ground yourself in cozy holiday routines that bring calm and order to your vibrant mind."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Collaborative endeavors and friendships benefit immensely from your visionary empathy and steady commitment. Join forces with pragmatic allies who appreciate your idealism and can help materialize collective goals."
+      "text": "Creative and romantic vibrations flow effortlessly toward you under tonight's harmonious water-sign lunation. Indulge in playful, heartfelt expressions of affection that make the holiday feel truly magical."
     }
   ],
-  "date": "December 23, 2026"
+  "date": "December 24, 2026"
 }
