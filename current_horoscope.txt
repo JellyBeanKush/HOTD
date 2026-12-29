@@ -1,66 +1,66 @@
 {
-  "summary": "The Sun in ambitious Capricorn harmonizes with a meticulous Virgo Moon today, channeling visionary goals into practical reality. With disciplined energy grounding the cosmos, it is an ideal moment to lay strategic, unshakeable foundations for the future.",
+  "summary": "Today's transits spotlight a potent blend of pragmatic Capricorn solar energy and an analytical, grounding lunar influence. As the calendar year draws to a close, the cosmos encourages clearing mental clutter, refining realistic resolutions, and laying durable foundations. Cultivate disciplined patience today, trusting that quiet preparation now yields powerful results in the coming year.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "Your pioneering ambitions receive a reality check from pragmatic planetary alignments today. Channel your impulsive drive into building detailed routines that support your long-term legacy."
+      "text": "The cosmic pressure urges you to channel your fiery drive into sustainable, measured commitments. Focus on refining your professional reputation and setting boundaries that protect your long-term energy."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Grounding earth energy works strongly in your favor, bringing calm clarity to complex creative endeavors. Take time to refine your craft and savor the tangible results of your persistent efforts."
+      "text": "Supportive earth energy harmonizes with your need for practical stability and intellectual growth. Take time to review upcoming travel or educational aspirations, ensuring your fiscal plans support them."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Introspection replaces your usual restlessness as domestic matters demand thoughtful organization today. Creating an orderly sanctuary at home will clear the mental clutter blocking your next big breakthrough."
+      "text": "The prevailing planetary climate invites you to cut through mental chatter and tackle complex emotional or financial knots. Candid discussions regarding shared resources will bring immense relief and clarity."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "Thoughtful conversations with close confidants yield practical solutions to lingering emotional dilemmas today. Trust in steady, methodical communication rather than letting reactive feelings dictate your boundaries."
+      "text": "The Capricorn Sun illuminates your partnership sector, demanding balanced reciprocity and mutual respect. Lean into honest collaboration while ensuring your personal needs are clearly communicated."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "Practical financial planning takes priority over grandiose displays of generosity right now. Reviewing your resource allocation today will ensure your ambitious creative vision remains sustainable."
+      "text": "Shifting toward productive routines allows you to restore order to your health and daily schedule. Small, disciplined habits implemented today will rebuild your stamina for forthcoming creative ventures."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "The Moon illuminates your sign, amplifying your intuitive precision and analytical prowess. Step forward with quiet confidence, as others look to your grounded insight for stability and direction."
+      "text": "Your natural eye for detail is fully supported by today's grounded cosmic architecture. Channel this precision into artistic endeavors or personal projects that require both heart and method."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Solitude provides the exact mental sanctuary you need to sort through hidden emotional stressors. Release the pressure to please everyone today and allow restful organization to recharge your spirit."
+      "text": "Domestic matters and foundational security take precedence over external social obligations today. Ground yourself by creating a peaceful sanctuary at home and resolving pending family matters."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "Collaborative networking aligns exceptionally well with your long-term professional ambitions today. Seek out reliable peers who share your work ethic, as steady alliances will yield lasting rewards."
+      "text": "Your communication is razor-sharp, making it an excellent day for negotiating terms or researching vital facts. Trust your penetrating instincts, but deliver your insights with diplomatic composure."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "Career demands require a focused, pragmatic approach rather than taking grand philosophical leaps today. Demonstrating reliability on detailed tasks will command the respect of leadership and mentors."
+      "text": "Channel your expansive optimism into tangible budgeting and concrete asset management. Anchoring your visionary dreams in realistic fiscal milestones gives your future plans authentic stability."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "The Sun in your sign grants you magnetic authority, which is further bolstered by supportive practical aspects. Channel this productive momentum into mapping out strategic personal goals with uncompromising discipline."
+      "text": "The Sun in your sign magnifies your personal authority, focus, and quiet resilience. Lead by steady example as your deliberate choices now lay the groundwork for major personal success."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Subtle energetic shifts encourage you to settle debts and streamline shared commitments. Facing financial or emotional obligations head-on will unlock a profound sense of psychological freedom."
+      "text": "A reflective atmospheric tone invites you to retreat from public demands and process recent developments. Solitude will recharge your intuitive faculties and clear away stale mental attachments."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Harmonious transits highlight the importance of balancing empathy with clear boundaries in your key partnerships. Ground your dreamy ideals into everyday collaborative habits to ensure mutual respect thrives."
+      "text": "Collaborative energy shines as you connect with dependable allies who share your ideals. Integrating practical strategy with your intuitive empathy allows you to make meaningful community impacts."
     }
   ],
-  "date": "December 27, 2026"
+  "date": "December 28, 2026"
 }
