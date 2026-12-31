@@ -1,66 +1,66 @@
 {
-  "summary": "As 2026 draws to a close, the cosmic atmosphere buzzes with a powerful Full Moon in Cancer, peaking right around this date and heightening emotional awareness. This lunar energy is balanced by a steadfast Capricorn Sun, grounding our ambitions while asking us to honor our deepest personal foundations. Expect a collective desire to nest, reflect, and emotionally prepare for the chapters ahead.",
+  "summary": "The year closes under a pragmatic yet visionary sky as the Capricorn Sun aligns with revolutionary shifts into airy and fiery terrain. An emphasis on balance and authentic self-mastery urges everyone to celebrate past milestones while preparing for rapid, forward-thinking growth in the year ahead.",
   "signs": [
     {
       "name": "Aries",
       "emoji": "♈",
-      "text": "The Cancer Full Moon illuminates your domestic sector, urging you to balance high-flying career goals with nurturing your home life. Take a well-deserved pause to recharge your physical and emotional batteries."
+      "text": "The transits in your sign call for blending serious personal discipline with inspired creative vision tonight. Celebrate how much emotional grit you have cultivated this year, and step confidently into your evolving leadership role."
     },
     {
       "name": "Taurus",
       "emoji": "♉",
-      "text": "Your communication channels are lit up with deep intuition and heartfelt honesty. Use this grounding energy to have meaningful conversations about your long-term security."
+      "text": "A stabilizing atmosphere invites you to ground your energy and appreciate tangible comforts this New Year's Eve. Reflect on the financial and values-based shifts of 2026, embracing the steady foundation you have established."
     },
     {
       "name": "Gemini",
       "emoji": "♊",
-      "text": "Financial and material matters take center stage as the cosmos encourages you to evaluate your resource management. Trust your gut instincts when making end-of-year budget adjustments."
+      "text": "Uranian currents electrify your personal sphere, making this a spontaneous and intellectually stimulating evening. Ring in the New Year surrounded by vibrant minds who support your ever-evolving perspective on life."
     },
     {
       "name": "Cancer",
       "emoji": "♋",
-      "text": "With the Full Moon blazing brightly in your sign, your emotional world is profoundly amplified. Step into your personal power, shed old vulnerabilities, and embrace your authentic self-expression."
+      "text": "The Capricorn Sun highlights your seventh house, drawing focus to your most cherished one-on-one relationships. Celebrate tonight by deepening bonds with loyal companions who consistently honor your emotional investments."
     },
     {
       "name": "Leo",
       "emoji": "♌",
-      "text": "A potent need for rest and spiritual retreat calls to you from behind the scenes. Allow yourself the grace to step back from the spotlight and process recent victories in solitude."
+      "text": "With Jupiter amplifying your sign, you radiate magnetic confidence, charisma, and high spirits as the clock strikes midnight. Soak up the celebratory spotlight and toast to an upcoming year primed for grand personal expansion."
     },
     {
       "name": "Virgo",
       "emoji": "♍",
-      "text": "Your social sphere and community connections bring unexpected emotional fulfillment today. Collaborate with trusted allies to lay down visionary plans for the upcoming year."
+      "text": "Supportive earth energy encourages you to let go of micro-management and revel in pure creative joy tonight. Acknowledge your continuous dedication throughout 2026 and allow yourself to celebrate with an open, relaxed heart."
     },
     {
       "name": "Libra",
       "emoji": "♎",
-      "text": "Professional aspirations and public recognition come into sharp, rewarding focus under these transits. Balance your drive for outward success with inner emotional satisfaction."
+      "text": "Lunar balance enhances your social grace, helping you foster elegance and harmony among loved ones tonight. Step into the threshold of 2027 feeling centered in your personal space and emotionally aligned with your goals."
     },
     {
       "name": "Scorpio",
       "emoji": "♏",
-      "text": "An expansive desire for philosophical exploration and new horizons tugs at your soul. Broaden your perspective by engaging with unfamiliar ideas or planning future travels."
+      "text": "Profound conversations and authentic revelations set the tone for your end-of-year reflections. Shed lingering emotional baggage before midnight, honoring the resilience that carried you through transformative milestones."
     },
     {
       "name": "Sagittarius",
       "emoji": "♐",
-      "text": "Deeply transformative emotional themes demand your attention and emotional bravery. Dive beneath the surface of shared resources or intimate bonds to find lasting healing."
+      "text": "Benefic planetary connections stir your passion for travel, wisdom, and festive celebration this evening. Embrace a bold and joyous atmosphere that reminds you of the expansive horizons calling your name in 2027."
     },
     {
       "name": "Capricorn",
       "emoji": "♑",
-      "text": "With the Sun firmly in your sign, your personal vitality and magnetism are at a yearly peak. Partnership dynamics are highlighted, inviting you to nurture your closest one-on-one connections."
+      "text": "Solar energy in your sign crowns your determination and validates the impressive endurance you showed throughout 2026. Stand tall in your achievements tonight, knowing you have laid durable bedrock for continued mastery."
     },
     {
       "name": "Aquarius",
       "emoji": "♒",
-      "text": "Daily routines and health habits come under the magnifying glass of the stars. Implement practical self-care rituals that support both your physical wellbeing and mental clarity."
+      "text": "Transformational currents in your sign ask you to reflect on your authentic purpose as the year draws to a close. Welcome the stroke of midnight by recommitting to the progressive changes you wish to bring into the world."
     },
     {
       "name": "Pisces",
       "emoji": "♓",
-      "text": "Romance, creativity, and joyful self-expression flow effortlessly through your spirit. Allow your artistic visions to take flight as you celebrate the magic of the season."
+      "text": "A refreshing social and communal energy uplifts your spirits, helping you dream up collective ambitions for the future. Surround yourself with empathetic friends who inspire your artistic instincts and replenish your faith."
     }
   ],
-  "date": "December 29, 2026"
+  "date": "December 31, 2026"
 }
